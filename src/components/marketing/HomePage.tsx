@@ -170,46 +170,46 @@ export function HomePage() {
               className="lg:col-span-6 space-y-8"
             >
               <Link
-                href="/launch-store"
-                className="inline-flex items-center gap-2.5 px-4.5 py-2.5 rounded-full bg-white/5 border border-white/10 backdrop-blur-md cursor-pointer hover:border-[var(--color-accent)]/40 hover:bg-white/10 transition-all text-xs font-semibold uppercase tracking-wider text-white"
+                href="/shop"
+                className="inline-flex items-center gap-2.5 px-4.5 py-2.5 rounded-full bg-white/5 border border-white/10 backdrop-blur-md cursor-pointer hover:border-[var(--color-accent)]/40 hover:bg-white/10 transition-all text-xs font-semibold uppercase tracking-wider text-white animate-pulse"
               >
-                <span className="w-2 h-2 rounded-full bg-[var(--color-accent)] animate-pulse" />
-                <span>Launch Your Shop in 24 Hours — Buy Website Setup</span>
+                <span className="w-2 h-2 rounded-full bg-[var(--color-accent)]" />
+                <span>✨ EID SPECIAL COLLECTION — UP TO 40% OFF</span>
               </Link>
 
               <h1 className="text-4xl md:text-6xl font-extrabold text-white leading-[1.08] tracking-tight">
-                Brilliant stores for <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent)] via-amber-200 to-amber-100">outstanding brands</span>
+                Experience the art of <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent)] via-amber-200 to-amber-100">minimal luxury fashion</span>
               </h1>
 
               <p className="text-neutral-400 text-lg leading-relaxed max-w-lg">
-                Stripe-level aesthetics, seamless payment options, and automated SteadFast & Pathao couriers. Deliver a stellar shopping experience that hooks customers.
+                Curated collections from local artisans and world-class designers. Experience premium quality, handpicked luxury apparel, and seamless nationwide delivery.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
                 <Link href="/shop" className="btn-accent !rounded-xl !py-4.5 !px-9 text-sm font-bold flex items-center justify-center gap-2 hover:shadow-[0_0_30px_rgba(201,169,110,0.3)] transition-all">
-                  Browse Collection <ArrowRight size={18} />
+                  Explore Shop <ArrowRight size={18} />
                 </Link>
                 <Link
-                  href="/launch-store"
+                  href="/shop?sort=newest"
                   className="btn-outline !border-white/15 !text-white hover:!bg-white/5 hover:!border-white/30 !rounded-xl !py-4.5 !px-9 text-sm font-bold text-center"
                 >
-                  Get Website Setup (৳9,999)
+                  New Arrivals
                 </Link>
               </div>
 
               {/* Stats Indicators */}
               <div className="grid grid-cols-3 gap-6 pt-10 border-t border-white/5 text-white">
                 <div>
-                  <p className="text-3xl font-extrabold text-white">10+</p>
-                  <p className="text-xs text-neutral-400 mt-1">Ready Presets</p>
+                  <p className="text-3xl font-extrabold text-white">50K+</p>
+                  <p className="text-xs text-neutral-400 mt-1">Happy Customers</p>
                 </div>
                 <div>
                   <p className="text-3xl font-extrabold text-white">100%</p>
-                  <p className="text-xs text-neutral-400 mt-1">Automated Flow</p>
+                  <p className="text-xs text-neutral-400 mt-1">Original Brands</p>
                 </div>
                 <div>
-                  <p className="text-3xl font-extrabold text-white">24h</p>
-                  <p className="text-xs text-neutral-400 mt-1">Setup Time</p>
+                  <p className="text-3xl font-extrabold text-white">2-3d</p>
+                  <p className="text-xs text-neutral-400 mt-1">Nationwide Delivery</p>
                 </div>
               </div>
             </motion.div>
@@ -229,7 +229,7 @@ export function HomePage() {
                   <div className="w-3 h-3 rounded-full bg-yellow-500/80" />
                   <div className="w-3 h-3 rounded-full bg-green-500/80" />
                   <div className="ml-4 px-3 py-0.5 rounded-lg bg-white/5 border border-white/5 text-[9px] font-mono text-neutral-500">
-                    localhost:3000/shop-demo
+                    banglashop.com/royal-collection
                   </div>
                 </div>
 
@@ -237,15 +237,15 @@ export function HomePage() {
                 <div className="space-y-6">
                   <div className="flex justify-between items-center pb-4 border-b border-white/5">
                     <div>
-                      <p className="text-[10px] text-neutral-500 uppercase tracking-widest">Storefront live stats</p>
-                      <h4 className="text-2xl font-bold text-white mt-1">৳42,950 <span className="text-xs font-medium text-neutral-400">today</span></h4>
+                      <p className="text-[10px] text-neutral-500 uppercase tracking-widest">Premium Silk Jamdani</p>
+                      <h4 className="text-2xl font-bold text-white mt-1">৳9,999 <span className="text-xs font-medium text-neutral-400">BDT</span></h4>
                     </div>
-                    <span className="px-2.5 py-1 rounded-lg bg-green-500/10 text-green-400 text-xs font-semibold">
-                      99% Successful Payments
+                    <span className="px-2.5 py-1 rounded-lg bg-[var(--color-accent)]/10 text-[var(--color-accent)] text-xs font-semibold">
+                      Best Seller 🌟
                     </span>
                   </div>
 
-                  {/* Live order alerts mockup */}
+                  {/* Curated product showcase mockup */}
                   <div className="space-y-3">
                     <motion.div
                       animate={{ y: [0, -4, 0] }}
@@ -253,13 +253,13 @@ export function HomePage() {
                       className="p-3.5 rounded-2xl bg-white/[0.02] border border-white/5 flex items-center justify-between"
                     >
                       <div className="flex items-center gap-3">
-                        <div className="w-8 h-8 rounded-full bg-pink-500/10 flex items-center justify-center text-pink-400 text-xs font-bold font-mono">৳</div>
+                        <div className="w-8 h-8 rounded-full bg-neutral-800 flex items-center justify-center text-xs">✨</div>
                         <div>
-                          <p className="text-xs font-medium text-white">bKash Payment Received</p>
-                          <p className="text-[10px] text-neutral-500">From Nusrat Jahan • 0171***9827</p>
+                          <p className="text-xs font-medium text-white">Free shipping applied</p>
+                          <p className="text-[10px] text-neutral-500">Auto-calculated for orders above ৳2,000</p>
                         </div>
                       </div>
-                      <span className="text-xs font-bold text-green-400">৳9,999</span>
+                      <span className="text-xs font-bold text-green-400">৳0 Shipping</span>
                     </motion.div>
 
                     <motion.div
@@ -268,13 +268,13 @@ export function HomePage() {
                       className="p-3.5 rounded-2xl bg-white/[0.02] border border-white/5 flex items-center justify-between"
                     >
                       <div className="flex items-center gap-3">
-                        <div className="w-8 h-8 rounded-full bg-blue-500/10 flex items-center justify-center text-blue-400 text-xs font-bold">🚚</div>
+                        <div className="w-8 h-8 rounded-full bg-neutral-800 flex items-center justify-center text-xs">🔥</div>
                         <div>
-                          <p className="text-xs font-medium text-white">SteadFast Courier Dispatched</p>
-                          <p className="text-[10px] text-neutral-500">Tracking Code: ST-8729384</p>
+                          <p className="text-xs font-medium text-white">142 active shoppers</p>
+                          <p className="text-[10px] text-neutral-500">Currently viewing this item</p>
                         </div>
                       </div>
-                      <span className="text-xs font-bold text-blue-400">Dhaka Sadar</span>
+                      <span className="text-xs font-bold text-[var(--color-accent)]">Live Trend</span>
                     </motion.div>
                   </div>
                 </div>
